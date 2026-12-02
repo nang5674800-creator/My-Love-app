@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Love ❤️</title>
+<style>
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #fff;
+  color: #444;
+  text-align: center;
+}
+header {
+  padding: 35px 15px;
+  background: #fff0f3;
+}
+h1 { color: #e75480; }
+.menu {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  padding: 20px;
+}
+button {
+  padding: 22px 10px;
+  border: 1px solid #ffe0e8;
+  border-radius: 18px;
+  background: #fff5f7;
+  color: #d94b78;
+  font-size: 17px;
+}
+#content {
+  padding: 25px;
+  line-height: 1.8;
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>My Love ❤️</h1>
+  <p>Welcome to our little world 💗</p>
+</header>
+
+<div class="menu">
+  <button onclick="show('letter')">💌 Love Letter</button>
+  <button onclick="show('photos')">📸 Our Memories</button>
+  <button onclick="show('counter')">⏳ Our Days</button>
+  <button onclick="show('surprise')">❤️ Surprise</button>
+  <button onclick="show('music')">🎵 Music</button>
+</div>
+
+<div id="content">
+  <h2>Welcome My Love 💕</h2>
+  <p>Choose something above ❤️</p>
+</div>
+
+<script>
+function show(type) {
+ const pages = {
+ letter: "💌 Love Letter<br>You are special to me ❤️",
+ photos: "📸 Our Memories<br>Our beautiful memories 💗",
+ counter: "⏳ Our Days<br>Every day is special ❤️",
+ surprise: "🎁 Surprise!<br>You are my favorite person 💕",
+ music: "🎵 Music<br>Our favorite song 💗"
+ };
+ document.getElementById("content").innerHTML =
+ "<h2>" + pages[type] + "</h2>";
+}
+</script>
+</body>
+</html>
